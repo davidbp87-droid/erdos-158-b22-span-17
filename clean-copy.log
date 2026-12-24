@@ -1,0 +1,11 @@
+17-point witness span 69 is B2[2] OK
+16-point control span 57 is B2[2] OK
+single-point mutations surviving as span-69 B2[2] sets: 0
+lower bound step: L(17) >= L(16)+1 = 58 (conditional on L(16)=57) OK
+ALL CHECKS PASSED
+k=13 D=35 found=0 nodes=2667253
+FOUND 0 1 2 3 8 10 20 21 24 25 29 33 36
+k=13 D=36 found=1 nodes=81292
+FOUND 0 1 2 3 9 10 23 24 27 29 35 39 40 43
+k=14 D=43 found=1 nodes=733143
+anneal built (full span scan: ./anneal 58 72 200000 60)
