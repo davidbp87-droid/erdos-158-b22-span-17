@@ -5,7 +5,7 @@ $58\le L_{2,2}(17)\le69$
 
 **Author:** David Balsa <davidbp87@gmail.com>
 
-**Repository:** REPO_URL_PLACEHOLDER
+**Repository:** https://github.com/davidbp87-droid/erdos-158-b22-span-17
 
 **Consent to publish:** Yes. I consent to publication of this submission
 and the linked repository.
