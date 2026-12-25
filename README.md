@@ -10,12 +10,16 @@ $B_2[2]$ set. It does not solve #158.
 
 ## Result
 
-$$58\le L_{2,2}(17)\le 69.$$
+$$58\le L_{2,2}(17)\le 66\quad\text{(upper end updated, see below).}$$
 
 - **Upper bound (unconditional).** The explicit set
   $$\{0,2,8,16,18,23,26,33,37,42,55,56,64,65,67,68,69\}$$
   is $B_2[2]$ (checked directly from the definition in `verify.py`), so
-  $L_{2,2}(17)\le69$. It was found by simulated annealing (`anneal.c`);
+  $L_{2,2}(17)\le69$. **Correction (25 Dec 2026, reviewer):** span-66
+  witnesses have since been submitted (after this package), so 69 is
+  **no longer the best known** upper bound; the current interval is
+  $58\le L_{2,2}(17)\le66$ (lower end conditional as below). The
+  span-69 witness remains valid. It was found by simulated annealing (`anneal.c`);
   annealing also found span-71, 72, 73, 74 witnesses en route, and
   near-misses with exactly one excess representation at spans 65–68, but
   no span $\le68$ witness and no unsatisfiability proof at any span
@@ -52,9 +56,9 @@ consistency reproduction, not an independent proof of the whole table.
   $L_{2,2}(17)$ bound.
 - OEIS searches found no sequence entry for $L_{2,2}(k)$ itself.
 - Searches of Zenodo/DataCite and arXiv/claims of Dec 2026 found no
-  $L_{2,2}(17)$ value, witness, or interval. Novelty is claimed only for
-  the explicit span-69 witness and the interval $58\le L_{2,2}(17)\le69$
-  (lower end conditional as stated), as of the search date.
+  $L_{2,2}(17)$ value, witness, or interval, as of the search date.
+  **Update (25 Dec 2026):** span-66 submissions after ours supersede
+  the span-69 bound, so no "best known" claim for 69 stands.
 
 ## Verification
 
@@ -70,7 +74,7 @@ consistency reproduction, not an independent proof of the whole table.
 
 ## Caveats
 
-- The interval is wide: the true $L_{2,2}(17)$ could be anywhere in
-  $[58,69]$. No exact value is claimed.
+- The interval is wide: with the later span-66 submissions the true
+  $L_{2,2}(17)$ could be anywhere in $[58,66]$. No exact value is claimed.
 - The lower bound 58 depends on the cited $L_{2,2}(16)=57$.
 - No complete solution of #158 and no prize is claimed.
